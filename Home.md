@@ -4,6 +4,6 @@
 
 ## Technologies
 
-### [ServiceStack](/wiki/ServiceStack)
+### [ServiceStack](/alertsense/ping-pong-ref/wiki/ServiceStack)
 
-### [Raspberry PI](/wiki/Raspberry_PI)
+### [Raspberry PI](/alertsense/ping-pong-ref/wiki/Raspberry-PI)
